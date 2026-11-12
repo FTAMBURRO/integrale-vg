@@ -123,7 +123,7 @@ export default function ProductCard({ product, useCatalogAccent = false }: Produ
                 }`}
                 onClick={(e) => {
                   e.stopPropagation();
-                  window.open(buildWhatsAppLink(`Hola! Me interesa el producto: ${product.name} - ${formatARS(product.price)}. ¿Cómo coordinamos?`), '_blank');
+                  window.open(buildWhatsAppLink(`Hola! Me interesa el producto: ${product.name} - ${formatARS(product.price)}. ¿Cómo coordinamos?`), '_blank', 'noopener,noreferrer');
                 }}
                 title="Consultar por WhatsApp"
               >

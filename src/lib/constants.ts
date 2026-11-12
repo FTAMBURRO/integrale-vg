@@ -8,7 +8,6 @@ export const SITE_CONFIG = {
   whatsapp: WHATSAPP_NUMBER,
   orderUrl: "https://pedido-integrale.vercel.app/",
   instagramUrl: "https://www.instagram.com/integralevg/",
-  facebookUrl: "https://facebook.com/integrale_vg",
 };
 
 export const getWhatsAppLink = (message: string = DEFAULT_WHATSAPP_MESSAGE) => {

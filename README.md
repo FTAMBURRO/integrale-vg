@@ -37,7 +37,7 @@ integrale-vg/
 ├── tailwind.config.js
 ├── postcss.config.js
 ├── tsconfig.json
-├── public/                  # imágenes, favicon, opengraph
+├── public/                  # imágenes, robots.txt, sitemap.xml, opengraph
 └── src/
     ├── App.tsx              # rutas
     ├── main.tsx             # entrada
@@ -52,7 +52,7 @@ integrale-vg/
     ├── hooks/
     ├── lib/
     │   ├── constants.ts     # WhatsApp, redes, datos del negocio
-    │   ├── products.ts      # 62 productos con precios en ARS
+    │   ├── products.ts      # 63 productos con precios en ARS
     │   └── utils.ts         # helpers (cn, formatARS)
     └── pages/
         ├── HomePage.tsx
